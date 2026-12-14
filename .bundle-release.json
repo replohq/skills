@@ -1,6 +1,6 @@
 {
-  "hash": "48e0cee594e02d01cfef19cfd1ae489ee429b49be1b20ddec4167326ec3adae1",
-  "version": "2.0.5",
+  "hash": "106a4255804a821ec152386ce5a24481387ad41226ffed4b8521149f369d6ab6",
+  "version": "2.0.6",
   "files": [
     ".claude-plugin/marketplace.json",
     ".claude-plugin/plugin.json",
