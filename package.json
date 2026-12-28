@@ -1,8 +1,8 @@
 {
   "name": "@replohq/replo",
   "private": true,
-  "version": "2.0.6",
-  "description": "Start and run a business online: build your site, sell products and manage your ads.",
+  "version": "2.0.7",
+  "description": "Start and run a business online: sites, products, ads, and commentable UI mockups & prototypes.",
   "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",

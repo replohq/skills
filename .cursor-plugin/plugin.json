@@ -1,8 +1,8 @@
 {
   "name": "replo",
   "displayName": "Replo",
-  "description": "Start and run a business online: build your site, sell products and manage your ads.",
-  "version": "2.0.6",
+  "description": "Start and run a business online: sites, products, ads, and commentable UI mockups & prototypes.",
+  "version": "2.0.7",
   "author": {
     "name": "Replo",
     "email": "support@replo.app"
@@ -19,6 +19,10 @@
     "ad-library",
     "website-builder",
     "landing-pages",
+    "ui-mockups",
+    "prototypes",
+    "wireframes",
+    "artifacts",
     "ab-testing",
     "analytics",
     "mcp"
